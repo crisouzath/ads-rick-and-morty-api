@@ -78,17 +78,11 @@ https://youtu.be/WcFhtFZk0jw?si=7dnwlzsM9cwRvhfU
 │
 ├── index.html
 ├── README.md
-│
 ├── css/
 │   └── style.css
-│
 ├── js/
 │   └── script.js
-│
 └── images/
-    ├── logo.png
-    ├── background.jpg
-    └── preview.png
 ```
 
 ---
